@@ -148,3 +148,4 @@ else:
             print("Conditions:", description)
             print("Weather code:", weather_code)
             print("Wind speed:", wind_speed, "km/h")
+            print("Have a great day!")
